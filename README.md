@@ -72,7 +72,7 @@ Os prints abaixo demonstram a configuração dos projetos, a organização dos q
 
 ### 4. Projeto Kanban
 
-![Projeto Kanban](prints/.png)
+![Projeto Kanban](prints/kanban.png)
 
 ### 6. Limite de WIP na coluna Em andamento
 
